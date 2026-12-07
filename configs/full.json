@@ -1,0 +1,12 @@
+{
+  "seq_len": 1250,
+  "patch_size": 16,
+  "stride": 8,
+  "dim": 512,
+  "depth": 4,
+  "heads": 8,
+  "mlp_dim": 2048,
+  "dropout": 0.1,
+  "init_ptt_lag": 3.0,
+  "init_sigma": 2.0
+}
